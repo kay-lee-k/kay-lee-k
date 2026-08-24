@@ -1,6 +1,6 @@
 ### Hi, I'm Yun Kim.
 
-Management Engineering (Information Systems) student working at the intersection of applied machine learning, causal/econometric analysis, and research methodology — mostly in Python, mostly on real (messy) data.
+Management Engineering (Information Systems) student working at the intersection of applied machine learning, causal/econometric analysis, and research methodology — mostly in Python, mostly on real data.
 
 ---
 
