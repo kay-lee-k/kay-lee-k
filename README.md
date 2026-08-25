@@ -1,13 +1,13 @@
 ### Hi, I'm Yun Kim.
 
-Management Engineering (Information Systems) student working at the intersection of applied machine learning, causal/econometric analysis, and research methodology — mostly in Python, mostly on real data.
+Management Engineering (Information Systems) student working at the intersection of applied machine learning in Python, using real-world data.
 
 ---
 
 #### Publications
 
 - Huh, J., Lee, G., Kim, S., **Kim, Y.**, Park, J., & Choi, G. (2024). "ESG research trends and future research directions in marketing: Integrating systematic literature review and text mining analysis." *Entrepreneurship & Environmental Social and Governance*, 4(1), 1–23.
-- **Kim, Y.**, Kim, S., Jung, M., & Lee, J. "Designing a Machine Learning-Based Performance Prediction System for Strategic Operations of Professional Baseball Teams." Best Paper Award, 57th KIICE Spring Conference (2025); currently under second-round review for journal publication (JICCE, Scopus-indexed). See [tabpfn-kbo-replication](https://github.com/kay-lee-k/tabpfn-kbo-replication) and [kbo-player-performance-prediction](https://github.com/kay-lee-k/kbo-player-performance-prediction).
+- **Kim, Y.**, Kim, S., Jung, M., & Lee, J. "Designing a Machine Learning-Based Performance Prediction System for Strategic Operations of Professional Baseball Teams." *Journal of Information and Communication Convergence Engineering*, 24(1), 18-31. Best Paper Award, 57th KIICE Spring Conference (2025). See [tabpfn-kbo-replication](https://github.com/kay-lee-k/tabpfn-kbo-replication) and [kbo-player-performance-prediction](https://github.com/kay-lee-k/kbo-player-performance-prediction).
 - **Kim, Y.** & Lee, J. "Color Extraction and Clustering Methods for Sentiment Analysis of Fashion Items: Comparing Machine Learning Methodologies." Manuscript in preparation. See [fashion-color-emotion-exploration](https://github.com/kay-lee-k/fashion-color-emotion-exploration) and [color-sentiment-fashion-ai](https://github.com/kay-lee-k/color-sentiment-fashion-ai).
 
 #### Conference presentations
