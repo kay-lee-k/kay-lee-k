@@ -26,6 +26,8 @@ Management Engineering (Information Systems) student working at the intersection
 
 #### Research & applied ML projects
 
+- **Few-shot visual anomaly detection under capture-condition mismatch** (team course project, 2026) — How capture conditions affect the evaluation of few-shot anomaly detection on welding images and MVTec AD, using PatchCore-style memory banks on frozen WideResNet-50 and DINOv2 features. *Code private.*
+- **HEAL: Hierarchy- and Event-Aware Learning** (team course project, 2026) — Humanitarian tweet classification on unseen disasters (HumAID, leave-one-event-out). *Code private.*
 - **[color-sentiment-fashion-ai](https://github.com/kay-lee-k/color-sentiment-fashion-ai)** — Multi-modal (color + Fashion-CLIP) sentiment prediction for fashion merchandising, with conformal-prediction uncertainty and SHAP interpretability.
 - **[cert-cues-trust-used-car-reviews](https://github.com/kay-lee-k/cert-cues-trust-used-car-reviews)** — Self-designed 2×2 survey experiment on how certification badges and review length affect buyer trust in used-car reviews.
 - **[field-experiment-replication](https://github.com/kay-lee-k/field-experiment-replication)** — Python replication of Li et al. (2017, *Marketing Science*) on weather and mobile ad effectiveness, re-implementing the original Stata analysis and reproducing its core findings.
